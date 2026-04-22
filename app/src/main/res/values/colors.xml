@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_beige">#F7F3EE</color>
+    <color name="bg_beige2">#EDE8E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="soft_bg">#F0EBE3</color>
+    <color name="border">#E2D9CE</color>
+
+    <color name="text_dark">#2E2416</color>
+    <color name="text_muted">#8F7F6D</color>
+
+    <color name="teal">#4D9C8F</color>
+    <color name="teal_dark">#3D8A7E</color>
+    <color name="sage">#7AAB8A</color>
+    <color name="butter">#E8C96A</color>
+    <color name="coral">#E07E6A</color>
+    <color name="lilac">#A98FD4</color>
+    <color name="sky">#6AADD4</color>
+
+    <!-- Material required -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

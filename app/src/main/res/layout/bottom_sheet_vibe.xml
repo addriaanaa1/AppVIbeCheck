@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottom_sheet"
+    android:padding="24dp">
+
+    <!-- Handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="@color/border"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dejar vibra 🌟"
+        android:textSize="22sp"
+        android:fontFamily="@font/fraunces_bold"
+        android:textColor="@color/text_dark"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Cómo está el ambiente?"
+        android:textSize="13sp"
+        android:textColor="@color/text_muted"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Place chip -->
+    <com.google.android.material.chip.Chip
+        android:id="@+id/tvPlaceName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📍 Lugar"
+        android:clickable="false"
+        android:checkable="false"
+        app:chipBackgroundColor="@color/soft_bg"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Vibe type chips -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TIPO DE VIBRA"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textColor="@color/text_muted"
+        android:fontFamily="@font/jakarta_semibold"
+        android:layout_marginBottom="8dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupVibes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:singleSelection="true"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Intensity -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="INTENSIDAD"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textColor="@color/text_muted"
+        android:fontFamily="@font/jakarta_semibold"
+        android:layout_marginBottom="6dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <SeekBar
+            android:id="@+id/seekIntensity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="70"
+            android:progressTint="@color/teal"
+            android:thumbTint="@color/teal"/>
+
+        <TextView
+            android:id="@+id/tvIntensityValue"
+            android:layout_width="40dp"
+            android:layout_height="wrap_content"
+            android:text="70"
+            android:textSize="16sp"
+            android:fontFamily="@font/fraunces_bold"
+            android:textColor="@color/teal"
+            android:gravity="end"
+            android:layout_marginStart="10dp"/>
+    </LinearLayout>
+
+    <!-- Message -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mensaje corto (opcional)"
+        android:layout_marginBottom="4dp"
+        style="@style/InputField">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textMultiLine"
+            android:maxLines="3"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/coral"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"/>
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Cancelar"
+            android:layout_marginEnd="8dp"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@color/soft_bg"
+            android:textColor="@color/text_muted"
+            style="@style/Widget.MaterialComponents.Button"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSubmitVibe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:text="Publicar vibra ✦"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@color/teal"
+            android:textColor="@color/white"
+            style="@style/Widget.MaterialComponents.Button"/>
+    </LinearLayout>
+</LinearLayout>

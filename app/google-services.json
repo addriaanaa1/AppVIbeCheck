@@ -1,0 +1,42 @@
+{
+  "_INSTRUCCIONES": "⚠️ Reemplaza este archivo con el google-services.json real de tu proyecto Firebase.",
+  "_PASOS": [
+    "1. Ve a https://console.firebase.google.com",
+    "2. Crea o abre tu proyecto",
+    "3. Agrega una app Android con package: com.vibecheck.app",
+    "4. Descarga google-services.json",
+    "5. Reemplaza este archivo con el descargado"
+  ],
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "tu-vibecheck-proyecto",
+    "storage_bucket": "tu-vibecheck-proyecto.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:xxxxxxxxxxxxxxxx",
+        "android_client_info": {
+          "package_name": "com.vibecheck.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "TU_WEB_CLIENT_ID.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "TU_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
